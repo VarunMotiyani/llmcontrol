@@ -56,7 +56,7 @@ class ModelCatalog:
         if "models" not in data:
             raise CatalogError("Model catalog must contain a 'models' key")
 
-        models_data = data["models"]
+        models_data: Any = data["models"]
         if not isinstance(models_data, dict):
             raise CatalogError("Models in catalog must be a dict")
         self.models = cast(dict[str, Any], models_data)
