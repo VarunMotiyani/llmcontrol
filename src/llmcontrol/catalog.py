@@ -29,7 +29,7 @@ class ModelCatalog:
         print(f"Cost tier: {gpt4_data['cost_tier']}")
     """
 
-    def __init__(self):
+    def __init__(self) -> None:
         """
         Initialize the model catalog by loading from YAML file.
 
