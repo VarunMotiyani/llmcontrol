@@ -36,6 +36,15 @@ class ProviderError(LLMControlError):
         super().__init__(f"[{provider}/{model}] {original}")
 
 
+class CatalogError(LLMControlError):
+    """
+    Raised when model catalog cannot be loaded or parsed.
+
+    This indicates a problem with the model_catalog.yaml file (missing, malformed YAML,
+    or invalid data). Check that the file exists and is valid YAML.
+    """
+
+
 class UnknownModelError(LLMControlError):
     """
     Raised when a model_id is not found in the model catalog.

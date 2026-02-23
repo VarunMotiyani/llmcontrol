@@ -1,0 +1,216 @@
+models:
+  gpt-5.2:
+    provider: "openai"
+    display_name: "GPT-5.2"
+    cost_tier: "premium"
+    quality_tier: "highest"
+    latency_tier: "low"
+    capabilities: [json_output, function_calling, vision, reasoning, streaming]
+    pricing:
+      input_per_1k: 0.003
+      output_per_1k: 0.006
+    context_window: 128000
+
+  gpt-5.2-pro:
+    provider: "openai"
+    display_name: "GPT-5.2 Pro"
+    cost_tier: "premium"
+    quality_tier: "highest"
+    latency_tier: "low"
+    capabilities: [json_output, function_calling, vision, reasoning, streaming, extended_context]
+    pricing:
+      input_per_1k: 0.005
+      output_per_1k: 0.010
+    context_window: 200000
+
+  gpt-5.2-chat:
+    provider: "openai"
+    display_name: "GPT-5.2 Chat"
+    cost_tier: "high"
+    quality_tier: "highest"
+    latency_tier: "low"
+    capabilities: [json_output, function_calling, streaming]
+    pricing:
+      input_per_1k: 0.0015
+      output_per_1k: 0.003
+    context_window: 128000
+
+  gpt-5:
+    provider: "openai"
+    display_name: "GPT-5"
+    cost_tier: "high"
+    quality_tier: "very_high"
+    latency_tier: "medium"
+    capabilities: [json_output, function_calling, vision, streaming]
+    pricing:
+      input_per_1k: 0.0005
+      output_per_1k: 0.0015
+    context_window: 128000
+
+  gpt-5-mini:
+    provider: "openai"
+    display_name: "GPT-5 Mini"
+    cost_tier: "medium"
+    quality_tier: "high"
+    latency_tier: "very_low"
+    capabilities: [json_output, function_calling, streaming]
+    pricing:
+      input_per_1k: 0.00015
+      output_per_1k: 0.0006
+    context_window: 128000
+
+  gpt-5-nano:
+    provider: "openai"
+    display_name: "GPT-5 Nano"
+    cost_tier: "low"
+    quality_tier: "medium"
+    latency_tier: "very_low"
+    capabilities: [streaming]
+    pricing:
+      input_per_1k: 0.00005
+      output_per_1k: 0.0001
+    context_window: 8192
+
+  gpt-5.1-codex:
+    provider: "openai"
+    display_name: "GPT-5.1 Codex"
+    cost_tier: "high"
+    quality_tier: "very_high"
+    latency_tier: "medium"
+    capabilities: [function_calling, streaming]
+    pricing:
+      input_per_1k: 0.0008
+      output_per_1k: 0.0024
+    context_window: 16000
+
+  gpt-5.1-codex-mini:
+    provider: "openai"
+    display_name: "GPT-5.1 Codex Mini"
+    cost_tier: "medium"
+    quality_tier: "medium"
+    latency_tier: "very_low"
+    capabilities: [streaming]
+    pricing:
+      input_per_1k: 0.0001
+      output_per_1k: 0.0004
+    context_window: 8192
+
+  gpt-4.1:
+    provider: "openai"
+    display_name: "GPT-4.1"
+    cost_tier: "medium"
+    quality_tier: "high"
+    latency_tier: "medium"
+    capabilities: [json_output, function_calling, vision, streaming]
+    pricing:
+      input_per_1k: 0.00003
+      output_per_1k: 0.00006
+    context_window: 128000
+
+  gpt-4.1-mini:
+    provider: "openai"
+    display_name: "GPT-4.1 Mini"
+    cost_tier: "low"
+    quality_tier: "medium"
+    latency_tier: "very_low"
+    capabilities: [json_output, streaming]
+    pricing:
+      input_per_1k: 0.000015
+      output_per_1k: 0.000020
+    context_window: 128000
+
+  gpt-4.1-nano:
+    provider: "openai"
+    display_name: "GPT-4.1 Nano"
+    cost_tier: "very_low"
+    quality_tier: "low"
+    latency_tier: "very_low"
+    capabilities: [streaming]
+    pricing:
+      input_per_1k: 0.000005
+      output_per_1k: 0.000010
+    context_window: 4096
+
+  gpt-4o:
+    provider: "openai"
+    display_name: "GPT-4o"
+    cost_tier: "medium"
+    quality_tier: "high"
+    latency_tier: "low"
+    capabilities: [json_output, function_calling, vision, streaming]
+    pricing:
+      input_per_1k: 0.000005
+      output_per_1k: 0.000015
+    context_window: 128000
+
+  gpt-4o-mini:
+    provider: "openai"
+    display_name: "GPT-4o Mini"
+    cost_tier: "low"
+    quality_tier: "medium"
+    latency_tier: "very_low"
+    capabilities: [json_output, function_calling, streaming]
+    pricing:
+      input_per_1k: 0.00000015
+      output_per_1k: 0.0000006
+    context_window: 128000
+
+  o3:
+    provider: "openai"
+    display_name: "O3"
+    cost_tier: "premium"
+    quality_tier: "highest"
+    latency_tier: "high"
+    capabilities: [reasoning, streaming]
+    pricing:
+      input_per_1k: 0.002
+      output_per_1k: 0.008
+    context_window: 128000
+
+  o3-pro:
+    provider: "openai"
+    display_name: "O3 Pro"
+    cost_tier: "premium"
+    quality_tier: "highest"
+    latency_tier: "very_high"
+    capabilities: [reasoning, extended_reasoning, streaming]
+    pricing:
+      input_per_1k: 0.004
+      output_per_1k: 0.020
+    context_window: 128000
+
+  o3-mini:
+    provider: "openai"
+    display_name: "O3 Mini"
+    cost_tier: "high"
+    quality_tier: "very_high"
+    latency_tier: "high"
+    capabilities: [reasoning, streaming]
+    pricing:
+      input_per_1k: 0.0008
+      output_per_1k: 0.0032
+    context_window: 128000
+
+  o1:
+    provider: "openai"
+    display_name: "O1"
+    cost_tier: "high"
+    quality_tier: "highest"
+    latency_tier: "high"
+    capabilities: [reasoning]
+    pricing:
+      input_per_1k: 0.0015
+      output_per_1k: 0.006
+    context_window: 128000
+
+  o1-mini:
+    provider: "openai"
+    display_name: "O1 Mini"
+    cost_tier: "medium"
+    quality_tier: "high"
+    latency_tier: "high"
+    capabilities: [reasoning]
+    pricing:
+      input_per_1k: 0.0003
+      output_per_1k: 0.0012
+    context_window: 128000
