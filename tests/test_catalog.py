@@ -1,6 +1,7 @@
 """Test model catalog loading and retrieval."""
 
-from llmcontrol.catalog import ModelCatalog, CatalogError
+from llmcontrol.catalog import ModelCatalog
+from llmcontrol.exceptions import CatalogError
 
 
 def test_catalog_loads_successfully():
