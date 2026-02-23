@@ -2,9 +2,12 @@
 
 import yaml
 from pathlib import Path
-from typing import Any, cast
+from typing import Any, TypeAlias, cast
 
 from llmcontrol.exceptions import CatalogError
+
+# Type alias for model metadata
+ModelMetadata: TypeAlias = dict[str, Any]
 
 
 class ModelCatalog:
@@ -56,10 +59,9 @@ class ModelCatalog:
         if "models" not in data:
             raise CatalogError("Model catalog must contain a 'models' key")
 
-        models_data: Any = data["models"]
-        if not isinstance(models_data, dict):
+        if not isinstance(data["models"], dict):
             raise CatalogError("Models in catalog must be a dict")
-        self.models = cast(dict[str, Any], models_data)
+        self.models = cast(ModelMetadata, data["models"])
 
     def get_model(self, model_id: str) -> dict[str, Any]:
         """
