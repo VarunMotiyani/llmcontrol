@@ -1,9 +1,8 @@
 """Model catalog loader and lookup."""
 
-import os
 import yaml
 from pathlib import Path
-from typing import Any
+from typing import Any, cast
 
 from llmcontrol.exceptions import CatalogError
 
@@ -28,6 +27,8 @@ class ModelCatalog:
         gpt4_data = catalog.get_model("gpt-4o")
         print(f"Cost tier: {gpt4_data['cost_tier']}")
     """
+
+    models: dict[str, Any]
 
     def __init__(self) -> None:
         """
@@ -55,10 +56,10 @@ class ModelCatalog:
         if "models" not in data:
             raise CatalogError("Model catalog must contain a 'models' key")
 
-        self.models = data["models"]
-
-        if not isinstance(self.models, dict):
+        models_data = data["models"]
+        if not isinstance(models_data, dict):
             raise CatalogError("Models in catalog must be a dict")
+        self.models = cast(dict[str, Any], models_data)
 
     def get_model(self, model_id: str) -> dict[str, Any]:
         """
@@ -82,4 +83,4 @@ class ModelCatalog:
         if model_id not in self.models:
             raise CatalogError(f"Model '{model_id}' not found in catalog. Available models: {', '.join(self.models.keys())}")
 
-        return self.models[model_id]
+        return cast(dict[str, Any], self.models[model_id])

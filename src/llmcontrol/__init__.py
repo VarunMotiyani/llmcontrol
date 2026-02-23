@@ -12,4 +12,11 @@ from llmcontrol.exceptions import (
 )
 
 # Public API will be populated as we build
-__all__ = []
+__all__ = [
+    "LLMControlError",
+    "ProviderError",
+    "UnknownModelError",
+    "UnsupportedIntentError",
+    "InputTooLargeError",
+    "NoModelAvailableError",
+]

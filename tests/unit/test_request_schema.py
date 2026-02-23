@@ -1,7 +1,7 @@
 """Test LLMRequest schema validation and creation."""
 
 import pytest
-from llmcontrol.schema.request import LLMRequest, IntentType
+from llmcontrol.schema.request import LLMRequest
 from llmcontrol.schema.constraints import Tone, Audience, Length, Format
 from llmcontrol.exceptions import InputTooLargeError
 

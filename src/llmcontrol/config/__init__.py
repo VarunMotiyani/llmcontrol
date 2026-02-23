@@ -21,7 +21,9 @@ def load_model_catalog() -> dict[str, Any]:
     """
     catalog_path = Path(__file__).parent / "model_catalog.yaml"
     with open(catalog_path, encoding="utf-8") as f:
-        return yaml.safe_load(f)
+        data = yaml.safe_load(f)
+        assert isinstance(data, dict), "Model catalog must be a dict"
+        return data
 
 
 # Load catalog at module import time so it's available to all components
