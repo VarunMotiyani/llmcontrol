@@ -1,14 +1,14 @@
 """Canonical request schema for LLM operations."""
 
 from dataclasses import dataclass, field
-from typing import Literal
+from typing import Literal, TypeAlias
 
 from llmcontrol.schema.constraints import Tone, Audience, Length, Format
 from llmcontrol.schema.capabilities import CapabilitySet
 from llmcontrol.exceptions import InputTooLargeError
 
 
-IntentType = Literal["summarize", "explain", "extract", "rewrite", "classify"]
+IntentType: TypeAlias = Literal["summarize", "explain", "extract", "rewrite", "classify"]
 """Supported intent types for LLM operations."""
 
 
